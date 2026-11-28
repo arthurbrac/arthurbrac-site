@@ -16,7 +16,7 @@ import shutil
 
 import markdown as md_lib
 import yaml
-from jinja2 import Environment, FileSystemLoader, select_autoescape
+from jinja2 import ChainableUndefined, Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 from PIL import Image, ImageOps
 
@@ -142,6 +142,8 @@ def main():
         autoescape=select_autoescape(["html"]),
         trim_blocks=True,
         lstrip_blocks=True,
+        # Un champ vidé dans Pages CMS disparaît du fichier : on le traite comme vide
+        undefined=ChainableUndefined,
     )
     env.filters["md"] = md
     env.filters["md_ligne"] = md_ligne
