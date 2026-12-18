@@ -20,9 +20,9 @@ livres:
   - titre: Rhapsodie pour une humanité
     adresse: rhapsodie-pour-une-humanite
     genre: Roman philosophique
-    annee: "2026"
-    a_paraitre: false
-    mention: Roman philosophique, 2026
+    annee: "2027"
+    a_paraitre: true
+    mention: Sortie en janvier 2027
     editeur: Les Passionnés de Bouquins
     isbn: 978-2-36351-186-7
     couverture: /medias/couvertures/rhapsodie-pour-une-humanite.jpg
